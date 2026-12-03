@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f5f6f7">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="GTA">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon.svg">
+<title>Garmin Training Analytics</title>
+<style>
+:root{--bg:#f4f6f5;--card:#fff;--ink:#17211d;--muted:#7c8982;--line:#e8ede9;--green:#167b54;--soft:#e7f3ed}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{padding:26px 20px 14px;display:flex;justify-content:space-between;align-items:center}h1{font-size:25px;margin:0;font-weight:750;letter-spacing:-.7px}.sub{color:var(--muted);font-size:11px;letter-spacing:1.3px;margin-top:5px}.avatar{width:38px;height:38px;border-radius:50%;background:var(--soft);display:grid;place-items:center;color:var(--green);font-weight:700}
+main{padding:8px 16px 100px;max-width:680px;margin:auto}.date{color:var(--muted);font-size:13px;margin:5px 4px 15px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:15px;min-width:0}.label{font-size:12px;color:var(--muted)}.value{font-size:29px;font-weight:750;letter-spacing:-1px;margin:8px 0 2px}.unit{font-size:12px;color:var(--muted)}.section{font-size:17px;font-weight:700;margin:24px 4px 12px}.wide{grid-column:1/-1}.trend{display:flex;align-items:end;gap:7px;height:78px;margin-top:14px}.bar{flex:1;background:#dcebe3;border-radius:6px 6px 2px 2px;min-height:8px}.bar:last-child{background:var(--green)}.days{display:flex;justify-content:space-between;color:var(--muted);font-size:10px;margin-top:7px}.rowline{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);font-size:13px}.rowline:last-child{border:0}.muted{color:var(--muted)}nav{position:fixed;bottom:0;left:0;right:0;background:#ffffffed;backdrop-filter:blur(16px);border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:10px 4px calc(10px + env(safe-area-inset-bottom));z-index:5}nav button{border:0;background:none;color:var(--muted);font-size:10px;display:grid;gap:4px;justify-items:center;padding:3px 8px}nav button b{font-size:19px;font-weight:500}nav button.active{color:var(--green)}.page{display:none}.page.active{display:block}.note{font-size:12px;line-height:1.5;color:var(--muted);margin:14px 4px}.pill{display:inline-block;background:var(--soft);color:var(--green);border-radius:20px;padding:5px 9px;font-size:11px}
+</style>
+</head>
+<body>
+<header><div><h1 id="heading">Обзор</h1><div class="sub">GARMIN TRAINING ANALYTICS</div></div><div class="avatar">G</div></header>
+<main>
+<section class="page active" id="overview">
+<div class="date">Твоя тренировочная статистика</div>
+<div class="grid">
+<div class="card"><div class="label">HRV · последняя ночь</div><div class="value">68</div><div class="unit">мс</div></div>
+<div class="card"><div class="label">Сон</div><div class="value">8:41</div><div class="unit">часы : минуты</div></div>
+<div class="card"><div class="label">Body Battery</div><div class="value">+72</div><div class="unit">заряд за день</div></div>
+<div class="card"><div class="label">Пульс покоя</div><div class="value">—</div><div class="unit">уд/мин · подключим Garmin</div></div>
+<div class="card wide"><div style="display:flex;justify-content:space-between;align-items:center"><b>Нагрузка за неделю</b><span class="pill">Демо-данные</span></div><div class="trend"><div class="bar" style="height:34%"></div><div class="bar" style="height:55%"></div><div class="bar" style="height:42%"></div><div class="bar" style="height:76%"></div><div class="bar" style="height:60%"></div><div class="bar" style="height:88%"></div><div class="bar" style="height:48%"></div></div><div class="days"><span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span><span>Вс</span></div></div>
+</div>
+<p class="note">Показатели HRV, сна и Body Battery — пример для оформления. Подключение Garmin добавим отдельно; пока это не актуальная сводка.</p>
+</section>
+<section class="page" id="workouts"><div class="section">Тренировки</div><div class="card"><div class="rowline"><b>История занятий</b><span class="muted">Garmin не подключён</span></div><p class="muted">Здесь появятся гребля на воде, тренажёр и другие занятия, а также время, дистанция и нагрузка.</p></div></section>
+<section class="page" id="analytics"><div class="section">Аналитика</div><div class="card"><b>Показатели тренировок</b><div class="rowline"><span>Пульсовые зоны</span><span class="muted">Ожидают данных</span></div><div class="rowline"><span>Скорость и дистанция</span><span class="muted">Ожидают данных</span></div><div class="rowline"><span>Аэробный эффект</span><span class="muted">Ожидают данных</span></div><div class="rowline"><span>Тренировочная нагрузка</span><span class="muted">Ожидают данных</span></div></div></section>
+<section class="page" id="recovery"><div class="section">Восстановление</div><div class="grid"><div class="card"><div class="label">HRV</div><div class="value">68</div><div class="unit">мс · пример</div></div><div class="card"><div class="label">Сон</div><div class="value">8:41</div><div class="unit">пример</div></div><div class="card"><div class="label">Body Battery</div><div class="value">+72</div><div class="unit">пример</div></div><div class="card"><div class="label">Пульс покоя</div><div class="value">—</div><div class="unit">нет данных</div></div></div><p class="note">Будем оценивать динамику показателей, а не делать выводы по одному измерению.</p></section>
+<section class="page" id="profile"><div class="section">Профиль и настройки</div><div class="card"><div class="rowline"><span>Источник данных</span><b>Garmin Connect</b></div><div class="rowline"><span>Подключение</span><span class="muted">В разработке</span></div><div class="rowline"><span>Версия приложения</span><b>0.1</b></div></div><p class="note">Не добавляй токены Garmin в публичный репозиторий GitHub.</p></section>
+</main>
+<nav>
+<button class="active" data-page="overview"><b>⌂</b>Обзор</button><button data-page="workouts"><b>▤</b>Тренировки</button><button data-page="analytics"><b>⌁</b>Аналитика</button><button data-page="recovery"><b>♡</b>Восстановление</button><button data-page="profile"><b>○</b>Профиль</button>
+</nav>
+<script>
+const names={overview:"Обзор",workouts:"Тренировки",analytics:"Аналитика",recovery:"Восстановление",profile:"Профиль"};
+document.querySelectorAll("nav button").forEach(button=>button.addEventListener("click",()=>{document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("active",b===button));document.querySelectorAll(".page").forEach(p=>p.classList.toggle("active",p.id===button.dataset.page));document.getElementById("heading").textContent=names[button.dataset.page];window.scrollTo(0,0)}));
+if("serviceWorker" in navigator && location.protocol.startsWith("http")) navigator.serviceWorker.register("./sw.js").catch(()=>{});
+</script>
+</body></html>
